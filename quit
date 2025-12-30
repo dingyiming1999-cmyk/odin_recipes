@@ -1,0 +1,23 @@
+[33mcommit 38fe7e272d460fe3ea85568499acc94b710860fe[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Daniel Ding <danielding1999@gmail.com>
+Date:   Mon Dec 29 23:03:42 2025 -0500
+
+    Add h1 in pizza.html
+
+[33mcommit 2a4b88aac4ef28a4ead9cfd5b60b05811d280fb3[m
+Author: Daniel Ding <danielding1999@gmail.com>
+Date:   Mon Dec 29 09:56:48 2025 -0500
+
+    Create pizza.html and add basic boilerplate
+
+[33mcommit 040f645de400da5903027c1b5e9877ce852b15f5[m
+Author: Daniel Ding <danielding1999@gmail.com>
+Date:   Mon Dec 29 09:54:45 2025 -0500
+
+    Add h1 heading in index.html
+
+[33mcommit 9b16d16278ef7b7f40ec3462978b9ab8883edb1e[m
+Author: Daniel Ding <danielding1999@gmail.com>
+Date:   Mon Dec 29 09:52:41 2025 -0500
+
+    Add basic Boilerplate for index.html
